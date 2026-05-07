@@ -1,0 +1,9 @@
+fpdf
+langchain
+langgraph
+langchain-google-genai
+langchain-community
+chromadb
+pypdf
+sentence-transformers
+streamlit
